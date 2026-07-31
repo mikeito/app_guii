@@ -1,0 +1,7 @@
+Illuminate\Database\QueryException
+SQLSTATE[22007]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]La conversion
+d'un type de données nvarchar en type de données datetime a créé une valeur hors limites.
+ (SQL: insert into [users] ([name], [email], [email_verified_at], [password],
+  [remember_token], [updated_at], [created_at]) values (Prof. Isaiah Schimmel Jr., maxwell56@example.net,
+  2024-06-18 16:08:56.809, $2y$10$92IXUNpkjO0rOQ5byMi.
+ Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi, fiHmKjsAik, 2024-06-18 16:08:56.848, 2024-06-18 16:08:56.848))

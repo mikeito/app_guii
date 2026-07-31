@@ -1,0 +1,37 @@
+<?php
+
+
+return [
+    'people' => 'People',
+    'customer_list' => 'Customer List',
+    'add_customer' => 'Add Customer',
+    'supplier_list' => 'Supplier List',
+    'add_supplier' => 'Add Supplier',
+    'user_list' => 'User List',
+    'add_user' => 'Add User',
+    'store_list' => 'Store List',
+    'add_store' => 'Add Store',
+    'places' => 'Places',
+    'new_country' => 'New Country',
+    'countries_list' => 'Countries List',
+    'new_state' => 'New State',
+    'state_list' => 'State List',
+    'report' => 'Report',
+    'purchase_order_report' => 'Purchase Order Report',
+    'inventory_report' => 'Inventory Report',
+    'sales_report' => 'Sales Report',
+    'invoice_report' => 'Invoice Report',
+    'purchase_report' => 'Purchase Report',
+    'supplier_report' => 'Supplier Report',
+    'customer_report' => 'Customer Report',
+    'users' => 'Users',
+    'new_user' => 'New User',
+    'users_list' => 'Users List',
+    'settings' => 'Settings',
+    'general_settings' => 'General Settings',
+    'email_settings' => 'Email Settings',
+    'payment_settings' => 'Payment Settings',
+    'currency_settings' => 'Currency Settings',
+    'group_permissions' => 'Group Permissions',
+    'tax_rates' => 'Tax Rates'
+];
